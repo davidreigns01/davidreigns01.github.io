@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>David Reigns — Backend Software Engineer &amp; Writer</title>
+  <meta name="description" content="David Reigns is a backend-focused software engineer based in Madrid with 3+ years of experience in systems integration, consulting (Deloitte), and product (Neurored TMS &amp; SCM), plus an MSc in AI." />
+  <meta property="og:title" content="David Reigns — Backend Software Engineer &amp; Writer" />
+  <meta property="og:description" content="Backend-focused software engineer with experience in international projects, system integration, day-to-day client communication, and the full software lifecycle." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://davidreigns01.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="David Reigns — Backend Software Engineer &amp; Writer" />
+  <meta name="twitter:description" content="Backend-focused software engineer with experience in international projects, system integration, consulting, and product." />
+  <link rel="canonical" href="https://davidreigns01.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1d08'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-size='15' fill='%23f8f9f5'%3EDR%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">
+        <span>David Reigns</span>
+        <span class="wordmark-tag">Madrid · ES</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#notes">Story &amp; Writing</a>
+        <a class="nav-link" href="#stack">Stack</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary" href="#contact">Contact</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="#work">Selected work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#notes">Story &amp; writing</a></li>
+        <li><a href="#stack">Technical stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-intro">
+          <div class="eyebrow hero-eyebrow">
+            <span>David Reigns</span>
+            <span class="hero-sep">/</span>
+            <span>Madrid, Spain</span>
+            <span class="hero-sep">/</span>
+            <span>Software Engineer &amp; Writer</span>
+          </div>
+
+          <h1 class="hero-title">Backend Software Engineer</h1>
+
+          <p class="hero-lead">
+            Backend-focused software engineer since 2023 with over three years of experience across
+            system integration, consulting, and product teams. Currently at
+            <strong>Neurored TMS &amp; SCM</strong> migrating legacy platforms and building
+            logistics middleware in <strong>Python</strong> with <strong>Apache Airflow</strong> and
+            <strong>FastAPI</strong>. Outside work, I write essays and build a personal brand.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-open-email>Email me</button>
+            <button class="btn btn-ghost" type="button" data-copy-email>Copy email</button>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/davidreigns01" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/davidreigns01/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://davidreigns01.substack.com/" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+            <a href="https://www.youtube.com/@davidreigns01" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+            <a href="https://davidreigns.com" target="_blank" rel="noopener noreferrer">davidreigns.com ↗</a>
+          </div>
+        </div>
+
+        <div class="fact-strip" aria-label="Profile overview">
+          <div>
+            <div class="fact-label">Current role</div>
+            <div class="fact-value">Junior Product Success Manager</div>
+            <div class="fact-sub">Neurored TMS &amp; SCM · Product Team</div>
+          </div>
+          <div>
+            <div class="fact-label">Experience</div>
+            <div class="fact-value">3+ years Backend</div>
+            <div class="fact-sub">Neurored &amp; Deloitte · Integration</div>
+          </div>
+          <div>
+            <div class="fact-label">Education &amp; certs</div>
+            <div class="fact-value">MSc AI · BSc CS</div>
+            <div class="fact-sub">UNIR · UCM · MuleSoft Developer I</div>
+          </div>
+          <div>
+            <div class="fact-label">Languages &amp; location</div>
+            <div class="fact-value">Spanish &amp; English (C1)</div>
+            <div class="fact-sub">Madrid, Spain · Remote</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">01 / Selected work</div>
+            <h2 class="section-title">Research, systems, and public experiments</h2>
+            <p class="section-intro">
+              Software, machine-learning research, stories, and public experiments — made with equal
+              care for systems and meaning.
+            </p>
+          </div>
+        </div>
+
+        <article class="project-flagship">
+          <div class="project-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="spec-badge">Master's Thesis · 8.5 / 10</span>
+                <span class="eyebrow">2025 · UNIR MSc in Artificial Intelligence</span>
+              </div>
+              <h3 class="project-name">Identifying virality patterns in YouTube videos from small channels</h3>
+              <p class="project-summary">
+                Examines which characteristics help a video from a small YouTube channel
+                (<strong>fewer than 10,000 subscribers</strong>) reach a wider audience — analyzing
+                titles, duration, categories, thumbnails, and engagement metrics to uncover useful
+                patterns for emerging creators.
+              </p>
+              <p class="project-usage">
+                Filtered <strong>4.82M trending records</strong> down to <strong>19,866 small-channel videos</strong> for classification modeling.
+              </p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-primary" href="https://davidreigns.com/en/projects/tfm" target="_blank" rel="noopener noreferrer">Project overview ↗</a>
+              <a class="btn btn-sm btn-ghost" href="https://github.com/davidreigns01" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+
+          <div class="project-grid">
+            <div class="pipeline-list">
+              <div class="pipeline-step">
+                <div class="step-key">01 · Premise</div>
+                <div class="step-text">
+                  Investigates what separates breakout videos from average uploads on small YouTube
+                  channels, evaluating metadata, title structure, duration, and visual thumbnail
+                  cues to guide emerging creators.
+                </div>
+              </div>
+              <div class="pipeline-step">
+                <div class="step-key">02 · Dataset</div>
+                <div class="step-text">
+                  Started from Kaggle's <strong>YouTube Trending Videos Dataset</strong> (4.82
+                  million rows), removed duplicates, and narrowed the cohort to channels with up to
+                  20,000 subscribers — yielding <strong>19,866 videos</strong> across countries and
+                  categories.
+                </div>
+              </div>
+              <div class="pipeline-step">
+                <div class="step-key">03 · Features</div>
+                <div class="step-text">
+                  Combined category, duration, and country features with title language detection
+                  (<strong>Lingua</strong>), sentiment scoring (<strong>TextBlob</strong>), and
+                  computer-vision thumbnail signals — face count, OCR text, and colourfulness via
+                  <strong>OpenCV</strong> and <strong>pytesseract</strong>.
+                </div>
+              </div>
+              <div class="pipeline-step">
+                <div class="step-key">04 · Modeling</div>
+                <div class="step-text">
+                  Built and evaluated four classification pipelines in Python —
+                  <strong>Logistic Regression</strong>, <strong>Random Forest</strong>,
+                  <strong>XGBoost</strong>, and <strong>MLPClassifier</strong> — addressing class
+                  imbalance with <strong>imbalanced-learn</strong>.
+                </div>
+              </div>
+            </div>
+
+            <aside class="eval-panel" aria-label="Master's Thesis research summary">
+              <div class="eval-header">
+                <span class="eval-title">Research summary</span>
+                <span class="eval-sub">MSc Thesis · UNIR</span>
+              </div>
+              <div class="eval-body">
+                <div class="eval-scope">Kaggle YouTube Trending Dataset · Small-channel cohort (2025)</div>
+
+                <div class="eval-compare">
+                  <div class="eval-bar-row">
+                    <div class="eval-bar-meta">
+                      <span class="eval-bar-label">Thesis evaluation grade</span>
+                      <span class="eval-bar-num">8.5 / 10</span>
+                    </div>
+                    <div class="bar-track" aria-hidden="true">
+                      <div class="bar-fill bar-fill-grade"></div>
+                    </div>
+                    <div class="eval-bar-detail">MSc in Artificial Intelligence · Universidad Internacional de La Rioja</div>
+                  </div>
+                </div>
+
+                <div class="eval-headtohead">
+                  <div class="eval-h2h-title">Dataset filtering &amp; cohort scope</div>
+                  <p class="eval-h2h-result">
+                    <strong>4.82M records</strong> deduplicated and scoped to
+                    <strong>19,866 videos</strong> from channels ≤20,000 subscribers.
+                  </p>
+                  <p class="eval-h2h-note">
+                    Evaluated categories, duration, countries, title language, and thumbnail traits
+                    prior to classifier training.
+                  </p>
+                </div>
+
+                <div class="eval-metrics">
+                  <div>
+                    <div class="mini-metric-val">4 models</div>
+                    <div class="mini-metric-label">Logistic Regression, Random Forest, XGBoost, and MLPClassifier</div>
+                  </div>
+                  <div>
+                    <div class="mini-metric-val">3 visual cues</div>
+                    <div class="mini-metric-label">Thumbnail faces, OCR text, and colourfulness via OpenCV</div>
+                  </div>
+                </div>
+
+                <p class="eval-quote">
+                  <strong>Key conclusion:</strong> category, title language, and duration showed
+                  useful associations with small-channel virality, while thumbnail features were
+                  less conclusive — virality can be partially anticipated, but not predicted with
+                  certainty.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="tag-list" aria-label="Master's Thesis stack">
+            <span class="tag">Python</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">pytesseract</span>
+            <span class="tag">TextBlob</span>
+            <span class="tag">Lingua</span>
+            <span class="tag">imbalanced-learn</span>
+            <span class="tag">matplotlib &amp; seaborn</span>
+          </div>
+        </article>
+
+        <article class="project-secondary">
+          <div class="project-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="spec-badge">Bachelor's Thesis · 10 / 10</span>
+                <span class="eyebrow">2023 · UCM BSc in Computer Science</span>
+              </div>
+              <h3 class="project-name">Sentiment analysis in social networks</h3>
+              <p class="project-summary">
+                Applied natural-language processing to measure public opinion across Twitter posts
+                and Law &amp; Crime YouTube broadcast comments during the 2022 Johnny Depp and Amber
+                Heard defamation trial, tracking how sentiment shifted day by day and hour by hour.
+              </p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-ghost" href="https://davidreigns.com/en/projects/stfg" target="_blank" rel="noopener noreferrer">Project overview ↗</a>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <div class="pillar-title">Corpus &amp; NLP pipeline</div>
+              <p class="pillar-text">
+                Sourced public <strong>Twitter</strong> posts and <strong>YouTube</strong> comments
+                from Kaggle, applying text cleaning, normalization, emoji handling, spell-checking,
+                and vectorization with <strong>NLTK</strong>, <code>emoji</code>, and
+                <code>enchant</code>.
+              </p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-title">Model comparison</div>
+              <p class="pillar-text">
+                Benchmarked <strong>Random Forest</strong>, <strong>KNN</strong>,
+                <strong>Naive Bayes</strong>, <strong>Logistic Regression</strong>, and
+                <strong>Support Vector Machine</strong> in Python and <strong>scikit-learn</strong>,
+                selecting Naive Bayes for its balance of accuracy and efficiency.
+              </p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-title">Time-series findings</div>
+              <p class="pillar-text">
+                Turned high-volume social conversations into interpretable time series of
+                positive-negative ratios, frequent words, and hourly trends — observing a generally
+                more favourable sentiment towards Johnny Depp. Awarded <strong>10/10</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="tag-list" aria-label="Bachelor's Thesis stack">
+            <span class="tag">Python</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">NLTK</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">matplotlib</span>
+            <span class="tag">emoji</span>
+            <span class="tag">enchant</span>
+            <span class="tag">Kaggle</span>
+          </div>
+        </article>
+
+        <article class="project-secondary">
+          <div class="project-top">
+            <div>
+              <div class="project-meta-row">
+                <span class="eyebrow">Since Sep 2026 · Writing, video &amp; personal brand</span>
+              </div>
+              <h3 class="project-name">David Reigns on YouTube &amp; Substack</h3>
+              <p class="project-summary">
+                Building a creative home alongside software engineering — sharing project progress,
+                long-form essays, and videos on technology, video games, society, and personal
+                updates under the motto <em>Scribo, loquor, somnio</em>.
+              </p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@davidreigns01" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+              <a class="btn btn-sm btn-ghost" href="https://davidreigns01.substack.com/" target="_blank" rel="noopener noreferrer">Substack ↗</a>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <div class="pillar-title">YouTube channel</div>
+              <p class="pillar-text">
+                The centerpiece of a personal brand at <strong>@davidreigns01</strong> — sharing
+                updates on software projects, video games, technology, social issues, and essays in
+                video form.
+              </p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-title">Substack newsletter</div>
+              <p class="pillar-text">
+                Long-form writing and personal reflections — including the latest essay,
+                <em>"Sí, María tiene derecho a pensar en lo que pudo ser"</em> (September 2026).
+              </p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-title">Join the Reigns</div>
+              <p class="pillar-text">
+                Connecting engineering discipline with creative curiosity across YouTube, Substack,
+                X, and Instagram — building unique things brick by brick.
+              </p>
+            </div>
+          </div>
+
+          <div class="tag-list" aria-label="Content topics">
+            <span class="tag">YouTube</span>
+            <span class="tag">Substack</span>
+            <span class="tag">Writing</span>
+            <span class="tag">Video</span>
+            <span class="tag">Technology</span>
+            <span class="tag">Video games</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">02 / Experience</div>
+            <h2 class="section-title">Product &amp; enterprise systems integration</h2>
+          </div>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-aside">
+            <div class="eyebrow">Sep 2023 – Present · Madrid</div>
+            <h3 class="exp-company">Neurored &amp; Deloitte</h3>
+            <div class="exp-client">Clients: XPD, INTTRA, Renfe, Telefónica, UFD-Naturgy</div>
+
+            <div class="role-timeline">
+              <div class="role-item current">
+                <div class="role-name">Junior Product Success Manager</div>
+                <div class="role-dates">Neurored TMS &amp; SCM · Dec 2025 – Present</div>
+              </div>
+              <div class="role-item">
+                <div class="role-name">Consultant (T&amp;T Consulting)</div>
+                <div class="role-dates">Deloitte · Sep 2025 – Dec 2025</div>
+              </div>
+              <div class="role-item">
+                <div class="role-name">Analyst (T&amp;T Consulting)</div>
+                <div class="role-dates">Deloitte · Sep 2023 – Sep 2025</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <p class="exp-overview">
+              Backend software engineer with over three years of experience across
+              <strong>system integration, consulting, and product teams</strong>. Driven by
+              willingness to learn, discipline, and day-to-day client communication across the full
+              software lifecycle — from legacy platform migrations at
+              <strong>Neurored TMS &amp; SCM</strong> to enterprise iPaaS architectures at
+              <strong>Deloitte</strong>.
+            </p>
+
+            <div class="exp-areas">
+              <div class="exp-card">
+                <div class="exp-card-num">01 / Legacy Migration · Neurored</div>
+                <h4 class="exp-card-title">Six-figure webMethods migration</h4>
+                <p class="exp-card-body">
+                  Organized and led a full migration of legacy systems from an external platform
+                  (<code>IBM webMethods</code>) to Neurored's own in-house solution — eliminating
+                  third-party platform overhead and saving the company six figures.
+                </p>
+              </div>
+
+              <div class="exp-card">
+                <div class="exp-card-num">02 / Logistics Middleware · Neurored</div>
+                <h4 class="exp-card-title">EDI messaging with Airflow &amp; FastAPI</h4>
+                <p class="exp-card-body">
+                  Developed Python middleware for exchanging <code>EDI</code> messages, shipping
+                  instructions, and logistics data using <code>Apache Airflow</code> and
+                  <code>FastAPI</code> across global supply-chain partners including
+                  <strong>XPD</strong> and <strong>INTTRA</strong>.
+                </p>
+              </div>
+
+              <div class="exp-card">
+                <div class="exp-card-num">03 / Consulting &amp; Supervision · Deloitte</div>
+                <h4 class="exp-card-title">MuleSoft iPaaS for Renfe &amp; mentoring</h4>
+                <p class="exp-card-body">
+                  Built advanced integration solutions with <code>MuleSoft</code> and
+                  <code>Anypoint Platform</code> for the new vending platform of
+                  <strong>Renfe</strong> (Spain's leading railway company), while supervising junior
+                  team members, managing direct client communication, testing, and documentation.
+                </p>
+              </div>
+
+              <div class="exp-card">
+                <div class="exp-card-num">04 / Enterprise Delivery · Deloitte</div>
+                <h4 class="exp-card-title">High-impact integrations across Spain</h4>
+                <p class="exp-card-body">
+                  Developed production integrations in <code>MuleSoft</code> and
+                  <code>Anypoint Studio</code> alongside comprehensive functional and technical
+                  documentation for top-tier Spanish enterprises: <strong>UFD-Naturgy</strong>,
+                  <strong>Telefónica de España</strong>, and <strong>Renfe</strong>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="credentials-grid" aria-label="Education, certifications, and languages">
+          <div>
+            <div class="eyebrow">Education · Nov 2024 – Nov 2025</div>
+            <div class="cred-title">MSc in Artificial Intelligence</div>
+            <div class="cred-meta">Universidad Internacional de La Rioja (UNIR) · ML, NLP, neural networks, agents, EDA &amp; Power BI · Thesis: 8.5/10</div>
+          </div>
+          <div>
+            <div class="eyebrow">Education · Sep 2019 – Jun 2023</div>
+            <div class="cred-title">BSc in Computer Science</div>
+            <div class="cred-meta">Universidad Complutense de Madrid (UCM) · DSA, databases, systems engineering, Agile &amp; AI · Thesis: 10/10</div>
+          </div>
+          <div>
+            <div class="eyebrow">Certification · Nov 2025</div>
+            <div class="cred-title">Advanced University Course in Data Analyst for IA</div>
+            <div class="cred-meta">UNIR – Universidad Internacional de La Rioja</div>
+          </div>
+          <div>
+            <div class="eyebrow">Certification · Mar 2023</div>
+            <div class="cred-title">Salesforce Certified MuleSoft Developer I</div>
+            <div class="cred-meta">Salesforce · Anypoint Platform &amp; MuleSoft integrations</div>
+          </div>
+          <div>
+            <div class="eyebrow">Languages</div>
+            <div class="cred-title">Spanish (Native) · English (C1)</div>
+            <div class="cred-meta">Cambridge FCE · Daily international client communication</div>
+          </div>
+          <div>
+            <div class="eyebrow">Location</div>
+            <div class="cred-title">Madrid, Spain</div>
+            <div class="cred-meta">Greater Madrid area · Remote</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">03 / Story &amp; writing</div>
+            <h2 class="section-title">Scribo, loquor, somnio</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter story and writing entries">
+            <button class="filter-pill active" type="button" data-filter="all" aria-pressed="true">All (5)</button>
+            <button class="filter-pill" type="button" data-filter="story" aria-pressed="false">Story</button>
+            <button class="filter-pill" type="button" data-filter="writing" aria-pressed="false">Writing</button>
+          </div>
+        </div>
+
+        <div class="notes-list">
+          <article class="note-row" data-category="writing">
+            <div class="note-aside">
+              <span class="note-cat">Substack</span>
+              <span class="note-source">Sep 15, 2026</span>
+            </div>
+            <div>
+              <h3 class="note-title">Sí, María tiene derecho a pensar en lo que pudo ser</h3>
+              <div class="note-columns">
+                <div>
+                  <div class="note-sublabel">Excerpt</div>
+                  <p class="note-text">
+                    <em>"¿Cómo no entender el que te pares a pensar en los cauces que pudo tener tu
+                    pasado si estás al final del presente?"</em>
+                  </p>
+                </div>
+                <div>
+                  <div class="note-sublabel">Publication</div>
+                  <p class="note-text">
+                    Published on Substack as part of <em>Scribo, loquor, somnio</em> — essays on
+                    memory, choices, technology, and culture.
+                    <a class="inline-link" href="https://davidreigns01.substack.com/p/si-maria-tiene-derecho-a-pensar-en" target="_blank" rel="noopener noreferrer">Read article on Substack ↗</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="note-row" data-category="story">
+            <div class="note-aside">
+              <span class="note-cat">Chapter 01</span>
+              <span class="note-source">Origins · Seseña</span>
+            </div>
+            <div>
+              <h3 class="note-title">The boy who lived</h3>
+              <div class="note-columns">
+                <div>
+                  <div class="note-sublabel">Roots</div>
+                  <p class="note-text">
+                    Born on a Spanish April Sunday in 2001 in Madrid, and raised since age three in
+                    the quiet town of Seseña — with grandparents as neighbours and aunts and uncles
+                    five minutes away on foot.
+                  </p>
+                </div>
+                <div>
+                  <div class="note-sublabel">Perspective</div>
+                  <p class="note-text">
+                    Growing up with family close by is a quiet privilege: having your closest ones
+                    nearby shapes both your best days and the tough decisions that define you.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="note-row" data-category="story">
+            <div class="note-aside">
+              <span class="note-cat">Chapter 02</span>
+              <span class="note-source">UCM &amp; UNIR</span>
+            </div>
+            <div>
+              <h3 class="note-title">The boy who studied</h3>
+              <div class="note-columns">
+                <div>
+                  <div class="note-sublabel">Foundations</div>
+                  <p class="note-text">
+                    Graduated in Computer Science from Universidad Complutense de Madrid (Spain's
+                    largest university), then went on to complete an MSc in Artificial Intelligence at
+                    UNIR.
+                  </p>
+                </div>
+                <div>
+                  <div class="note-sublabel">Mindset</div>
+                  <p class="note-text">
+                    Since primary school, education has been about equipping yourself with as many
+                    mental tools as possible — and treating graduation as the start of learning, not
+                    the finish line.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="note-row" data-category="story">
+            <div class="note-aside">
+              <span class="note-cat">Chapter 03</span>
+              <span class="note-source">Consulting &amp; Product</span>
+            </div>
+            <div>
+              <h3 class="note-title">The boy who worked</h3>
+              <div class="note-columns">
+                <div>
+                  <div class="note-sublabel">Career so far</div>
+                  <p class="note-text">
+                    Started working right after graduating, building a backend-focused path
+                    integrating systems, orchestrating APIs, and shipping dependable solutions in
+                    both consultancy and product teams.
+                  </p>
+                </div>
+                <div>
+                  <div class="note-sublabel">Beyond the day job</div>
+                  <p class="note-text">
+                    Committed to progressing in software engineering while carving out time for side
+                    projects, writing, video creation, and building a personal brand.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="note-row" data-category="story">
+            <div class="note-aside">
+              <span class="note-cat">Chapter 04</span>
+              <span class="note-source">Vision &amp; Favourites</span>
+            </div>
+            <div>
+              <h3 class="note-title">The boy who dreams</h3>
+              <div class="note-columns">
+                <div>
+                  <div class="note-sublabel">Guiding principle</div>
+                  <p class="note-text">
+                    The future is built brick by brick through actions in the present — raising a
+                    family, exploring the planet, and creating unique things that bring joy to
+                    others.
+                  </p>
+                </div>
+                <div>
+                  <div class="note-sublabel">A few favourite things</div>
+                  <p class="note-text">
+                    <strong>Super Mario Galaxy</strong> &amp; <strong>Nintendo DS</strong>,
+                    <strong>Mary Poppins</strong>, <strong>Code Lyoko</strong>,
+                    <strong>Snivy</strong>, <strong>ABBA</strong>, travelling across
+                    <strong>China</strong>, and Bernabéu nights with <strong>Real Madrid</strong>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">04 / Technical stack</div>
+            <h2 class="section-title">Tools &amp; capabilities in production</h2>
+          </div>
+        </div>
+
+        <div class="stack-table">
+          <div class="stack-row">
+            <div class="stack-group">Languages &amp; Backend</div>
+            <ul class="stack-items">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Java</li>
+              <li>C/C++</li>
+              <li>PL/SQL</li>
+              <li>Backend Development</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <div class="stack-group">Integration &amp; Orchestration</div>
+            <ul class="stack-items">
+              <li>MuleSoft</li>
+              <li>Anypoint Platform</li>
+              <li>Apache Airflow</li>
+              <li>IBM webMethods</li>
+              <li>EDI Messaging</li>
+              <li>System Integration</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <div class="stack-group">Data &amp; Applied AI</div>
+            <ul class="stack-items">
+              <li>Machine Learning</li>
+              <li>NLP</li>
+              <li>scikit-learn</li>
+              <li>XGBoost</li>
+              <li>pandas &amp; NumPy</li>
+              <li>OpenCV &amp; pytesseract</li>
+              <li>NLTK</li>
+              <li>EDA &amp; Power BI</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <div class="stack-group">Cloud, Delivery &amp; Practices</div>
+            <ul class="stack-items">
+              <li>AWS</li>
+              <li>GitHub</li>
+              <li>Jenkins</li>
+              <li>CI/CD</li>
+              <li>Postman</li>
+              <li>Elasticsearch</li>
+              <li>Jira</li>
+              <li>Scrum</li>
+              <li>Technical Documentation</li>
+              <li>Troubleshooting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-eyebrow">Contact</div>
+          <h2 class="footer-heading">Would you like to build a great idea together?</h2>
+          <p class="footer-copy">
+            Based in Madrid, Spain (greater Madrid area &amp; remote). For backend engineering,
+            system integration, product challenges, or any kind of inquiry, reach out by email or
+            on my socials — I'll be glad to answer.
+          </p>
+        </div>
+
+        <div class="footer-actions">
+          <button class="btn btn-inverse" type="button" data-open-email>Email me</button>
+          <button class="btn btn-inverse-ghost" type="button" data-copy-email>Copy email</button>
+          <a class="btn btn-inverse-ghost" href="https://www.linkedin.com/in/davidreigns01/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>David Reigns · Madrid, Spain · Scribo, loquor, somnio</span>
+        <div class="footer-links">
+          <a href="https://github.com/davidreigns01" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/davidreigns01/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://davidreigns01.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a>
+          <a href="https://www.youtube.com/@davidreigns01" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://x.com/davidreigns01" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.instagram.com/davidreigns01" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://davidreigns.com" target="_blank" rel="noopener noreferrer">davidreigns.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sr-status" id="copyToast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
